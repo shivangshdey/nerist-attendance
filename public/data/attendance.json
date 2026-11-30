@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:31:26.203Z",
+  "updatedAt": "2026-11-30T12:19:38.431Z",
   "threshold": 0.75,
   "student": {
     "name": "Shivangsh Dey",
@@ -434,6 +434,20 @@
       "type": "theory",
       "start": "2026-12-09T09:30:00.000Z",
       "end": "2026-12-09T10:30:00.000Z",
+      "room": "DB-R-15",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 645713,
+      "code": "EC24004",
+      "name": "Wireless Communication",
+      "type": "theory",
+      "start": "2026-12-09T10:30:00.000Z",
+      "end": "2026-12-09T11:30:00.000Z",
       "room": "DB-R-15",
       "faculty": "",
       "rescheduled": false,
