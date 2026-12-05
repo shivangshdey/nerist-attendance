@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:10:57.064Z",
+  "updatedAt": "2026-12-05T19:29:38.479Z",
   "threshold": 0.75,
   "student": {
     "name": "Shivangsh Dey",
@@ -559,13 +559,13 @@
       "name": "VLSI Design",
       "type": "practical",
       "start": "2026-12-14T09:30:00.000Z",
-      "end": "2026-12-14T10:30:00.000Z",
+      "end": "2026-12-14T11:30:00.000Z",
       "room": "EC-VLSI",
       "faculty": "",
       "rescheduled": false,
       "extra": false,
       "status": null,
-      "periods": 1
+      "periods": 2
     }
   ]
 }
