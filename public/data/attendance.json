@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:43:57.717Z",
+  "updatedAt": "2026-12-05T11:10:57.064Z",
   "threshold": 0.75,
   "student": {
     "name": "Shivangsh Dey",
@@ -547,6 +547,20 @@
       "start": "2026-12-14T06:30:00.000Z",
       "end": "2026-12-14T07:30:00.000Z",
       "room": "R-01",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 645259,
+      "code": "EC24102",
+      "name": "VLSI Design",
+      "type": "practical",
+      "start": "2026-12-14T09:30:00.000Z",
+      "end": "2026-12-14T10:30:00.000Z",
+      "room": "EC-VLSI",
       "faculty": "",
       "rescheduled": false,
       "extra": false,
