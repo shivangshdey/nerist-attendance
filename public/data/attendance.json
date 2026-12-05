@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:41:29.721Z",
+  "updatedAt": "2026-12-05T09:43:57.717Z",
   "threshold": 0.75,
   "student": {
     "name": "Shivangsh Dey",
@@ -532,6 +532,20 @@
       "type": "theory",
       "start": "2026-12-11T09:30:00.000Z",
       "end": "2026-12-11T10:30:00.000Z",
+      "room": "R-01",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 652678,
+      "code": "HS24041",
+      "name": "Managing Stress",
+      "type": "theory",
+      "start": "2026-12-14T06:30:00.000Z",
+      "end": "2026-12-14T07:30:00.000Z",
       "room": "R-01",
       "faculty": "",
       "rescheduled": false,
