@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:29:06.898Z",
+  "updatedAt": "2026-12-07T12:06:57.762Z",
   "threshold": 0.75,
   "student": {
     "name": "Shivangsh Dey",
@@ -420,6 +420,34 @@
       "type": "theory",
       "start": "2026-12-16T06:30:00.000Z",
       "end": "2026-12-16T07:30:00.000Z",
+      "room": "DB-R-15",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 645662,
+      "code": "EC24012",
+      "name": "Semiconductor Device Modelling",
+      "type": "theory",
+      "start": "2026-12-16T09:30:00.000Z",
+      "end": "2026-12-16T10:30:00.000Z",
+      "room": "DB-R-15",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 645714,
+      "code": "EC24004",
+      "name": "Wireless Communication",
+      "type": "theory",
+      "start": "2026-12-16T10:30:00.000Z",
+      "end": "2026-12-16T11:30:00.000Z",
       "room": "DB-R-15",
       "faculty": "",
       "rescheduled": false,
