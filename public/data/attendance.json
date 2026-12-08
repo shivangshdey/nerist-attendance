@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:33:37.942Z",
+  "updatedAt": "2026-12-08T12:19:33.425Z",
   "threshold": 0.75,
   "student": {
     "name": "Shivangsh Dey",
@@ -448,6 +448,34 @@
       "type": "theory",
       "start": "2026-12-16T10:30:00.000Z",
       "end": "2026-12-16T11:30:00.000Z",
+      "room": "DB-R-15",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 645739,
+      "code": "EC24004",
+      "name": "Wireless Communication",
+      "type": "theory",
+      "start": "2026-12-17T06:30:00.000Z",
+      "end": "2026-12-17T07:30:00.000Z",
+      "room": "DB-R-15",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 704039,
+      "code": "EC24101",
+      "name": "Antenna and Radar Engineering",
+      "type": "theory",
+      "start": "2026-12-17T10:30:00.000Z",
+      "end": "2026-12-17T11:30:00.000Z",
       "room": "DB-R-15",
       "faculty": "",
       "rescheduled": false,
