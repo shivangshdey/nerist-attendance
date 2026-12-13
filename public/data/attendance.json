@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:20:47.827Z",
+  "updatedAt": "2026-12-13T06:02:23.620Z",
   "threshold": 0.75,
   "student": {
     "name": "Shivangsh Dey",
@@ -566,6 +566,34 @@
       "extra": false,
       "status": null,
       "periods": 2
+    },
+    {
+      "id": 645638,
+      "code": "EC24012",
+      "name": "Semiconductor Device Modelling",
+      "type": "theory",
+      "start": "2026-12-22T02:30:00.000Z",
+      "end": "2026-12-22T03:30:00.000Z",
+      "room": "DB-R-15",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
+    },
+    {
+      "id": 652704,
+      "code": "HS24041",
+      "name": "Managing Stress",
+      "type": "theory",
+      "start": "2026-12-22T04:30:00.000Z",
+      "end": "2026-12-22T05:30:00.000Z",
+      "room": "R-01",
+      "faculty": "",
+      "rescheduled": false,
+      "extra": false,
+      "status": null,
+      "periods": 1
     }
   ]
 }
